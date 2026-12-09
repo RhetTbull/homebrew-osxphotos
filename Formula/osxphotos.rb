@@ -3,8 +3,8 @@ class Osxphotos < Formula
 
   desc "Export photos from Apple Photos app and query the Photos database"
   homepage "https://github.com/RhetTbull/osxphotos"
-  url "https://files.pythonhosted.org/packages/37/24/f1df22cee33127de0e5b51cafb8a9cdaba0deeeb8d99c905341740201d0a/osxphotos-0.78.1.tar.gz"
-  sha256 "726164b29cafc971aa72b7076d82c6155032cdfc44f4451130d22b334e90733f"
+  url ""
+  sha256 ""
   license "MIT"
 
   depends_on :macos
